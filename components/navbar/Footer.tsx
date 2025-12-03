@@ -59,7 +59,7 @@ export default function Footer() {
                   label: "Discord",
                 },
                 {
-                  href: "https://www.youtube.com/@ANDDOTA2",
+                  href: "https://www.youtube.com/@ANDEsports",
                   icon: "🎥",
                   label: "Youtube",
                 },
